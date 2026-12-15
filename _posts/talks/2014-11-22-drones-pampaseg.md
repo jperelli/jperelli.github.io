@@ -3,6 +3,7 @@ layout: post
 title: Drones Pampaseg
 comments: true
 category: talk
+description: "Qué aprendimos construyendo un dron con amigos, y las implicancias de seguridad informática y física del uso de drones."
 ---
 
 En 2014 nos juntamos con 3 amigos a construir un dron con arduino.

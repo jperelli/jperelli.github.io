@@ -3,6 +3,7 @@ layout: post
 title: GDPR & EU cookies law compliance
 comments: true
 category: talk
+description: "An introduction to GDPR for developers, and how it shapes the way an outsourced team builds software."
 ---
 
 celeratalks, @celerative office in La Plata, Argentina, 30 May 2018

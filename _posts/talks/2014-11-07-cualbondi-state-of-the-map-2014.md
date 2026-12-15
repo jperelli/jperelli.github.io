@@ -3,6 +3,7 @@ layout: post
 title: Cualbondi @ State of the Map 2014
 comments: true
 category: talk
+description: "Cómo Cualbondi usa y aporta a OpenStreetMap para resolver la falta de datos de mapeo con pocos recursos."
 ---
 
 Al comenzar una startup fomentada por una idea innovadora, inicialmente se tienen recursos escasos. Esto también aplica a los datos de mapeo de cualbondi, para los cuales utilizamos herramientas construídas sobre OpenStreetmap cuando Google Maps no fue suficiente. En esta charla contamos que partes de cualbondi utilizan OSM, y en dónde colaboramos todos los dias con la comunidad, para generar un ciclo virtuoso que potencia OSM y cualbondi.

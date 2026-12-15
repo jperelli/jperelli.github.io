@@ -3,6 +3,7 @@ layout: post
 title: Cualbondi SotM LATAM
 comments: true
 category: talk
+description: "How Cualbondi is building a router on top of OpenStreetMap data to make it publicly available."
 ---
 
 State of the Map Latin America @Buenos Aires, Argentina, 24 Sep 2018

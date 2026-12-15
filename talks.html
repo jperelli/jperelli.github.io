@@ -12,6 +12,9 @@ title: Talks
         </span>
         <span>{{ post.title }}</span>
       </a>
+      {% if post.description %}
+        <p class="item-description">{{ post.description }}</p>
+      {% endif %}
     </div>
   {% endfor %}
 </div>

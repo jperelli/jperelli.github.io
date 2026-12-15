@@ -685,8 +685,8 @@ tbody tr:nth-child(odd) td { background-color: var(--bg-soft); }
 .archive { margin-top: 1.5rem; }
 .archive .item {
   display: flex;
-  align-items: baseline;
-  gap: 1rem;
+  flex-direction: column;
+  gap: 0.3rem;
   padding: 0.55rem 0;
   border-bottom: 1px solid var(--border);
 }
@@ -698,6 +698,12 @@ tbody tr:nth-child(odd) td { background-color: var(--bg-soft); }
   color: var(--text);
 }
 .archive .item a:hover { color: var(--accent); text-decoration: none; }
+.archive .item-description {
+  margin: 0;
+  padding-left: 5.5rem;
+  font-size: 0.9rem;
+  color: var(--text-faint);
+}
 .archive .date {
   flex-shrink: 0;
   font-size: 0.85rem;

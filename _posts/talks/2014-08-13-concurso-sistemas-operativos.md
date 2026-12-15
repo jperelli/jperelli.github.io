@@ -3,6 +3,7 @@ layout: post
 title: Concurso Sistemas Operativos
 comments: true
 category: talk
+description: "Charla relámpago sobre seguridad en sistemas operativos Linux, dada en un concurso docente de la UTN FRLP."
 ---
 
 El tema es seguridad en sistemas operativos. Es una charla muy rápida (~10 minutos), pensada para introducir algunos conceptos de seguridad en linux.

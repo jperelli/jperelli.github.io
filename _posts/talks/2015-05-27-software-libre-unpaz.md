@@ -3,6 +3,7 @@ layout: post
 title: Software Libre @ UNPAZ
 comments: true
 category: talk
+description: "Charla introductoria sobre qué es el software libre para público general, con la analogía de la receta del choripán."
 ---
 
 La hicimos con [Maxi Castro](https://www.facebook.com/castro.maximiliano) para la [1° Jornada sobre Tecnologías Abiertas](http://www.unpaz.edu.ar/contenido/324) en la Universidad Nacional de José C. Paz

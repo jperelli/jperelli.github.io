@@ -3,6 +3,7 @@ layout: post
 title: Capacitacion SVN + issue tracker
 comments: true
 category: talk
+description: "Capacitación interna sobre SVN como sistema de control de versiones y Redmine como issue tracker."
 ---
 
 Es una capacitación interna sobre SVN como versionador de código y conceptos de trabajo con un sistema de control de versiones y un pantallazo de redmine como issue tracker.

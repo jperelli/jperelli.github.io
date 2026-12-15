@@ -3,6 +3,7 @@ layout: post
 title: Concurso Sintaxis y Semántica del Lenguaje
 comments: true
 category: talk
+description: "Charla relámpago sobre recursión, con ejemplos, dada en un concurso docente de la UTN FRLP."
 ---
 
 El tema es recursión. Está explicado con ejemplos, es una charla muy rápida (~10 minutos), pensada para introducir los conceptos y teoría básica de recursión con ejemplos a programadores que todavía no saben ese tema.

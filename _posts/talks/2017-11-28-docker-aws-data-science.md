@@ -3,6 +3,7 @@ layout: post
 title: Docker + AWS for Data Science
 comments: true
 category: talk
+description: "An easy introduction to Docker, docker-compose and AWS deployment, pitched at data scientists."
 ---
 
 Easy introduction into docker, docker-compose and aws deployment of docker containers for data scientists.

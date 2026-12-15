@@ -3,9 +3,12 @@ layout: post
 title: Apps mobile hibridas con ionic
 comments: true
 category: talk
+description: "Capacitación sobre cómo crear apps móviles híbridas con Ionic, de preparar el entorno a publicarlas en las stores."
 ---
 
 Charla de capacitación sobre creación de apps mobile hibridas utilizando ionic.
+
+Recorre el camino completo: instalar las herramientas necesarias (Android Studio, Xcode, cordova, ionic), entender la diferencia entre las versiones de ionic sobre angular 1 y 2, y los pasos para subir la app terminada a Google Play y al App Store.
 
 <iframe src="//www.slideshare.net/slideshow/embed_code/key/5gstwN11cQZD1Q" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe>
 
