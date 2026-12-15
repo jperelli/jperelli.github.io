@@ -5,7 +5,7 @@ comments: true
 category: post
 ---
 
-In [cualbondi](https://cualbondi.com.ar/) I was trying to upgrade the postgresql server to the latest version, but we also use postgis there and we wanted to upgrade it also.
+In [cualbondi](https://cualbondi.com/) I was trying to upgrade the postgresql server to the latest version, but we also use postgis there and we wanted to upgrade it also.
 
  - Postgresql database had to be migrated from version 10 to 11
  - Postgis extension from 2.4 to 2.5

@@ -8,7 +8,7 @@ description: "How Cualbondi is building a router on top of OpenStreetMap data to
 
 State of the Map Latin America @Buenos Aires, Argentina, 24 Sep 2018
 
-We are building a router based on data from OpenStreetMap to make it publicly avaiable to the world in cualbondi.com.ar.
+We are building a router based on data from OpenStreetMap to make it publicly avaiable to the world in [cualbondi.com](https://cualbondi.com/).
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/sl_lUSA_p98" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
